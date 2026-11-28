@@ -11,10 +11,11 @@ thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 
 ## Dữ liệu
 
-`data.js` (hằng `DATABASE.sources`): 2 dòng sản phẩm, 104 model:
+`data.js` (hằng `DATABASE.sources`): 3 dòng sản phẩm, 128 model:
 
 - Dàn ngưng bay hơi BAC CXV — 42 model
 - Dàn ngưng bay hơi BAC VXC — 62 model
+- Dàn ngưng bay hơi BAC CXV-T (2–4 module) — 24 model (BAC_CXV.pdf tr. 23; nhiệt thải = số tấn × 4,307 kW, tỷ lệ của dòng CXV)
 
 Số liệu trích từ catalogue của hãng, chỉ để **tham khảo sơ bộ** — đối chiếu tài liệu gốc
 hoặc nhà cung cấp trước khi chọn thiết bị cho dự án thực tế.
